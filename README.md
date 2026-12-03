@@ -145,8 +145,7 @@ flowchart LR
 
 ![Page](https://img.shields.io/badge/Page-1%20of%203-0B72D7?style=for-the-badge&labelColor=031B3A) ![Role](https://img.shields.io/badge/Role-Navigation%20Hub-2EC4FF?style=for-the-badge&labelColor=031B3A) ![Cards](https://img.shields.io/badge/Cards-2%20clickable-0B4F9E?style=for-the-badge&labelColor=031B3A)
 
-<img src="screenshots/01_home_page.png" width="92%" alt="Home page"/>
-
+[![Home page](HomePage.png)](HomePage.png)
 </div>
 
 The landing page gives a quick summary of the report and works as the **navigation hub**.
