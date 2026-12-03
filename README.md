@@ -1,4 +1,4 @@
-# SALES-SUPERSTORE-DASHBOARD
+# SALES SUPERSTORE-DASHBAORD
 <a id="top"></a>
 <div align="center">
 
@@ -85,26 +85,34 @@
 <br/>
 
 <a id="overview"></a>
-<img src="https://capsule-render.vercel.app/api?type=slice&height=90&color=0:031B3A,100:0B72D7&text=PROJECT%20OVERVIEW&fontColor=ffffff&fontSize=28&fontAlign=50&fontAlignY=50" width="100%" alt="Project Overview"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:031B3A,100:0B72D7&text=%F0%9F%9A%80%20%20PROJECT%20OVERVIEW&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="Project Overview"/>
+
+<div align="center">
+
+![Dataset](https://img.shields.io/badge/Dataset-Superstore-0B72D7?style=for-the-badge&labelColor=031B3A) ![Visuals](https://img.shields.io/badge/Visuals-7%20%284%20KPI%20%2B%203%20Charts%29-2EC4FF?style=for-the-badge&labelColor=031B3A) ![Slicers](https://img.shields.io/badge/Slicers-2-0B4F9E?style=for-the-badge&labelColor=031B3A) ![Pages](https://img.shields.io/badge/Pages-3-54B5FB?style=for-the-badge&labelColor=031B3A)
+
+</div>
 
 This is an interactive **Power BI report** built on the classic **Superstore** retail dataset. It converts **9,994 order lines (2014 to 2017)** into an easy-to-read analytics story with three parts: a designed home page, a KPI and chart dashboard, and an order-level detail table.
 
-**Questions this report answers**
+### 🔭 Questions this report answers
 
-| | Question |
-|:-:|---|
-| 💰 | How much **revenue and profit** is the store generating? |
-| 🏷️ | Which **categories** sell the most, and which ones really make money? |
-| 🗺️ | Which **regions** are the strongest and the weakest? |
-| 🧾 | What do the individual **orders** look like (customer, category, sales, profit, quantity)? |
+| | Question | Where to look |
+|:-:|---|---|
+| 💰 | How much **revenue and profit** is the store generating? | 📊 KPI cards |
+| 🏷️ | Which **categories** sell the most, and which really make money? | 📊 Category charts |
+| 🗺️ | Which **regions** are the strongest and the weakest? | 📊 Region chart |
+| 🧾 | What do the individual **orders** look like? | 🧾 Order Details |
 
 ### 🎯 Objectives
 
-- Build a **professional, themed dashboard** that any business user can read.
-- Track the four core measures: **Sales, Profit, Quantity and Discount**.
-- Compare performance by **Category** and **Region**.
-- Give an **order-level table** for drill-down and verification.
-- Add **navigation and slicers** so the report feels like a small app.
+| ✔ | Goal |
+|:-:|---|
+| 🎨 | Build a **professional, themed dashboard** that any business user can read |
+| 📏 | Track the four core measures: **Sales, Profit, Quantity and Discount** |
+| ⚖️ | Compare performance by **Category** and **Region** |
+| 🔍 | Give an **order-level table** for drill-down and verification |
+| 🧭 | Add **navigation and slicers** so the report feels like a small app |
 
 ### 🗂️ Report Flow
 
@@ -123,96 +131,131 @@ flowchart LR
 | 2 | 📊 **SALES DASHBOARD** | High-level performance | 4 KPI cards, 3 charts, 2 slicers, custom icons |
 | 3 | 🧾 **ORDER DETAILS** | Transaction-level view | Detailed table with sales, profit and quantity |
 
+> [!NOTE]
 > All pages use a **1920 x 1080** canvas set to *Fit to Page*.
-
 
 <div align="right"><a href="#top">⬆️ Back to top</a></div>
 
 <br/>
 
 <a id="home"></a>
-<img src="https://capsule-render.vercel.app/api?type=slice&height=90&color=0:0B72D7,100:031B3A&text=HOME%20PAGE&fontColor=ffffff&fontSize=28&fontAlign=50&fontAlignY=50" width="100%" alt="Home Page"/>
-
-The landing page gives a quick summary and works as the **navigation hub**. Two clickable cards take the viewer to the **Sales Dashboard** and the **Order Details** page.
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:0B72D7,100:031B3A&text=%F0%9F%8F%A0%20%20HOME%20PAGE&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="Home Page"/>
 
 <div align="center">
+
+![Page](https://img.shields.io/badge/Page-1%20of%203-0B72D7?style=for-the-badge&labelColor=031B3A) ![Role](https://img.shields.io/badge/Role-Navigation%20Hub-2EC4FF?style=for-the-badge&labelColor=031B3A) ![Cards](https://img.shields.io/badge/Cards-2%20clickable-0B4F9E?style=for-the-badge&labelColor=031B3A)
+
 <img src="screenshots/01_home_page.png" width="92%" alt="Home page"/>
+
 </div>
 
+The landing page gives a quick summary of the report and works as the **navigation hub**.
+
+| Card | Click it to open | What you get |
+|---|---|---|
+| 🔷 **SALES DASHBOARD** | Page 2 | KPIs, category and region insights |
+| 🩵 **ORDER DETAILS** | Page 3 | Order-level detailed records |
+
+> [!TIP]
+> Start here. Click a card on the home page and the report jumps straight to that page.
 
 <div align="right"><a href="#top">⬆️ Back to top</a></div>
 
 <br/>
 
 <a id="dashboard"></a>
-<img src="https://capsule-render.vercel.app/api?type=slice&height=90&color=0:031B3A,100:2EC4FF&text=SALES%20DASHBOARD&fontColor=ffffff&fontSize=28&fontAlign=50&fontAlignY=50" width="100%" alt="Sales Dashboard"/>
-
-The main analysis page: four KPI cards, three charts and two slicers, all in the same dark-blue Tidal look.
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:031B3A,100:2EC4FF&text=%F0%9F%93%8A%20%20SALES%20DASHBOARD&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="Sales Dashboard"/>
 
 <div align="center">
+
+![KPI Cards](https://img.shields.io/badge/KPI%20Cards-4-0B72D7?style=for-the-badge&labelColor=031B3A) ![Charts](https://img.shields.io/badge/Charts-3-2EC4FF?style=for-the-badge&labelColor=031B3A) ![Slicers](https://img.shields.io/badge/Slicers-2-0B4F9E?style=for-the-badge&labelColor=031B3A) ![Theme](https://img.shields.io/badge/Theme-Tidal%20Dark-54B5FB?style=for-the-badge&labelColor=031B3A)
+
 <img src="screenshots/02_sales_dashboard.png" width="92%" alt="Sales dashboard"/>
+
 </div>
 
 ### 🔹 KPI Cards
 
-| KPI | What it shows | Aggregation |
-|---|---|---|
-| 💵 **Total Sales** | Overall revenue | Sum of Sales |
-| 💰 **Total Profit** | Overall profit earned | Sum of Profit |
-| 📦 **Total Quantity** | Units sold | Sum of Quantity |
-| 🏷️ **Average Discount** | Typical discount given | Average of Discount |
+<table>
+<tr>
+<td align="center" width="25%">💵<br/><b>Total Sales</b><br/><sub>Sum of Sales</sub></td>
+<td align="center" width="25%">💰<br/><b>Total Profit</b><br/><sub>Sum of Profit</sub></td>
+<td align="center" width="25%">📦<br/><b>Total Quantity</b><br/><sub>Sum of Quantity</sub></td>
+<td align="center" width="25%">🏷️<br/><b>Average Discount</b><br/><sub>Average of Discount</sub></td>
+</tr>
+</table>
 
 ### 🔹 Charts
 
 | Chart | Type | Fields | What it tells you |
-|---|---|---|---|
+|---|:-:|---|---|
 | **Profit by Category** | 🥧 Pie | Category, Profit | Each category's share of total profit |
 | **Sales by Category** | 📊 Bar | Category, Sales (high to low) | Revenue comparison across categories |
 | **Profit by Region** | 📊 Bar | Region, Profit (high to low) | Strongest and weakest regions |
 
-### 🔹 Slicers
+### 🔹 Slicers (Filters)
 
-- 🗺️ **Region** slicer filters the KPI cards and the category charts.
-- 🏷️ **Category** slicer filters the region chart.
-- The category sales chart is set so that it does not filter the KPI cards (custom visual interactions).
+| Slicer | Filters |
+|---|---|
+| 🗺️ **Region** | KPI cards and the category charts |
+| 🏷️ **Category** | The region chart |
 
+The category sales chart is set so that it does not filter the KPI cards (custom visual interactions).
+
+> [!IMPORTANT]
 > 🔎 **Report-level filter:** the whole report is filtered to **Ship Mode = Second Class and Standard Class**. First Class and Same Day orders are excluded from every visual, and all numbers in this README follow that filter.
-
 
 <div align="right"><a href="#top">⬆️ Back to top</a></div>
 
 <br/>
 
 <a id="orders"></a>
-<img src="https://capsule-render.vercel.app/api?type=slice&height=90&color=0:0B4F9E,100:031B3A&text=ORDER%20DETAILS&fontColor=ffffff&fontSize=28&fontAlign=50&fontAlignY=50" width="100%" alt="Order Details"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:0B4F9E,100:031B3A&text=%F0%9F%A7%BE%20%20ORDER%20DETAILS&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="Order Details"/>
+
+<div align="center">
+
+![Page](https://img.shields.io/badge/Page-3%20of%203-0B72D7?style=for-the-badge&labelColor=031B3A) ![Level](https://img.shields.io/badge/Level-Order%20Lines-2EC4FF?style=for-the-badge&labelColor=031B3A) ![Use](https://img.shields.io/badge/Use-Drill-down-0B4F9E?style=for-the-badge&labelColor=031B3A)
+
+<img src="screenshots/03_order_details.png" width="92%" alt="Order details page"/>
+
+</div>
 
 A detailed, order-level table for drilling into individual transactions and checking the numbers behind the dashboard.
 
-<div align="center">
-<img src="screenshots/03_order_details.png" width="92%" alt="Order details page"/>
-</div>
+**Columns shown**
 
-**Columns shown:** Order Num.1 · Order Num.2 · Ship Date (Year / Quarter / Month / Day) · Category · Sub Category · Customer Name · Sum of Sales · Sum of Profit · Sum of Quantity
+`Order Num.1` `Order Num.2` `Ship Date (Year / Quarter / Month / Day)` `Category` `Sub Category` `Customer Name` `Sum of Sales` `Sum of Profit` `Sum of Quantity`
 
+> [!TIP]
+> Use this page to spot loss-making orders and to verify any number shown on the dashboard.
 
 <div align="right"><a href="#top">⬆️ Back to top</a></div>
 
 <br/>
 
 <a id="dataset"></a>
-<img src="https://capsule-render.vercel.app/api?type=slice&height=90&color=0:031B3A,100:0B72D7&text=DATASET%20DETAILS&fontColor=ffffff&fontSize=28&fontAlign=50&fontAlignY=50" width="100%" alt="Dataset Details"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:031B3A,100:0B72D7&text=%F0%9F%97%83%EF%B8%8F%20%20DATASET%20DETAILS&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="Dataset Details"/>
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="25%"><h3>9,994</h3><sub>ORDER LINES</sub></td>
+<td align="center" width="25%"><h3>793</h3><sub>CUSTOMERS</sub></td>
+<td align="center" width="25%"><h3>49</h3><sub>STATES</sub></td>
+<td align="center" width="25%"><h3>3 / 17</h3><sub>CATEGORIES / SUB-CATEGORIES</sub></td>
+</tr>
+</table>
+
+</div>
 
 | Item | Detail |
 |---|---|
-| 📁 Table | superstore pr1 (2) |
-| 🧮 Total records | **9,994** order lines |
+| 📁 Table | `superstore pr1 (2)` |
 | 📅 Order period | **03 Jan 2014 to 30 Dec 2017** |
-| 👥 Unique customers | **793** |
-| 📍 States covered | **49** |
-| 🗂️ Categories / Sub-categories | **3** / **17** |
-| 🧑‍💼 Segments | Consumer, Corporate, Home Office |
-| 🚚 Ship modes | Standard Class, Second Class, First Class, Same Day |
-| 🌎 Regions | Central, East, South, West |
+| 🧑‍💼 Segments | Consumer · Corporate · Home Office |
+| 🚚 Ship modes | Standard Class · Second Class · First Class · Same Day |
+| 🌎 Regions | Central · East · South · West |
 
 <details>
 <summary><b>📖 Data Dictionary (click to expand)</b></summary>
@@ -249,60 +292,78 @@ A detailed, order-level table for drilling into individual transactions and chec
 
 </details>
 
-### 🎨 Design and Theme
+<div align="right"><a href="#top">⬆️ Back to top</a></div>
+
+<br/>
+
+<a id="design"></a>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:0B72D7,100:031B3A&text=%F0%9F%8E%A8%20%20DESIGN%20%26%20THEME&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="Design & Theme"/>
 
 The report uses the built-in **Tidal** theme on a dark navy background with white text and glowing blue cards.
 
-| Swatch | Colour | Hex | Used for |
-|:-:|---|---|---|
-| 🟦 | Midnight Navy | `#031B3A` | Backgrounds |
-| 🔷 | Deep Blue | `#0B4F9E` | Headers, primary bars |
-| 🔹 | Royal Blue | `#0B72D7` | Cards, accents |
-| 💠 | Electric Cyan | `#2EC4FF` | Highlights, glow |
-| 🩵 | Sky Blue | `#54B5FB` | KPI values, secondary charts |
+<div align="center">
+
+![Midnight Navy](https://img.shields.io/badge/Midnight%20Navy-%23031B3A?style=for-the-badge)
+![Deep Blue](https://img.shields.io/badge/Deep%20Blue-%230B4F9E?style=for-the-badge)
+![Royal Blue](https://img.shields.io/badge/Royal%20Blue-%230B72D7?style=for-the-badge)
+![Electric Cyan](https://img.shields.io/badge/Electric%20Cyan-%232EC4FF?style=for-the-badge&labelColor=2EC4FF)
+![Sky Blue](https://img.shields.io/badge/Sky%20Blue-%2354B5FB?style=for-the-badge&labelColor=54B5FB)
+
+</div>
+
+| Colour | Hex | Used for |
+|---|---|---|
+| 🟦 Midnight Navy | `#031B3A` | Backgrounds |
+| 🔷 Deep Blue | `#0B4F9E` | Headers, primary bars |
+| 🔹 Royal Blue | `#0B72D7` | Cards, accents |
+| 💠 Electric Cyan | `#2EC4FF` | Highlights, glow |
+| 🩵 Sky Blue | `#54B5FB` | KPI values, secondary charts |
 
 Custom icons (sales bars, money bag, boxes, discount tag, location pin, category tag, order receipt) are added to every KPI and chart so the dashboard is friendly and easy to scan.
-
 
 <div align="right"><a href="#top">⬆️ Back to top</a></div>
 
 <br/>
 
 <a id="insights"></a>
-<img src="https://capsule-render.vercel.app/api?type=slice&height=90&color=0:0B72D7,100:2EC4FF&text=KEY%20INSIGHTS&fontColor=ffffff&fontSize=28&fontAlign=50&fontAlignY=50" width="100%" alt="Key Insights"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:0B72D7,100:2EC4FF&text=%F0%9F%92%A1%20%20KEY%20INSIGHTS&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="Key Insights"/>
+
+<div align="center"><sub>All figures follow the report filter (Second Class and Standard Class). Bars show each item's share of total profit.</sub></div>
 
 ### 📌 Overall
 
 | Metric | Value |
-|---|---|
-| Total Sales | **about 1.82M** |
-| Total Profit | **about 221.5K** |
-| Total Quantity | **30,220 units** |
-| Average Discount | **about 15.5%** |
-| Unique orders | **3,958** |
+|---|---:|
+| 💵 Total Sales | **about 1.82M** |
+| 💰 Total Profit | **about 221.5K** |
+| 📦 Total Quantity | **30,220 units** |
+| 🏷️ Average Discount | **about 15.5%** |
+| 🧾 Unique orders | **3,958** |
 
 ### 🏷️ By Category
 
-| Category | Sales | Profit | Avg Discount |
-|---|---:|---:|---:|
-| 🥇 Technology | about 636.7K | about 109.3K | about 13.1% |
-| 🪑 Furniture | about 592.1K | about 14.6K | about 17.2% |
-| 📎 Office Supplies | about 588.6K | about 97.7K | about 15.6% |
+| Category | Sales | Profit | Profit share | Avg Discount |
+|---|---:|---:|---|---:|
+| 🥇 Technology | about 636.7K | about 109.3K | `██████████` 49% | about 13.1% |
+| 🪑 Furniture | about 592.1K | about 14.6K | `█░░░░░░░░░` 7% | about 17.2% |
+| 📎 Office Supplies | about 588.6K | about 97.7K | `█████████░` 44% | about 15.6% |
 
 ### 🗺️ By Region
 
-| Region | Sales | Profit |
-|---|---:|---:|
-| 🌟 West | about 552.1K | about 77.6K |
-| East | about 521.9K | about 67.8K |
-| Central | about 422.1K | about 34.5K |
-| South | about 321.4K | about 41.6K |
+| Region | Sales | Profit | Profit share |
+|---|---:|---:|---|
+| 🌟 West | about 552.1K | about 77.6K | `███████░░░` 35% |
+| East | about 521.9K | about 67.8K | `██████░░░░` 31% |
+| Central | about 422.1K | about 34.5K | `███░░░░░░░` 16% |
+| South | about 321.4K | about 41.6K | `████░░░░░░` 19% |
 
 ### 🔍 What Stands Out
 
-> 🥇 **Technology is the star:** highest sales and highest profit, with the lowest average discount.
+> [!IMPORTANT]
+> 🥇 **Technology** has the highest sales and profit, with the lowest average discount.
 
-> ⚠️ **Furniture sells a lot but earns very little profit**, and it gets the highest discounts.
+> [!WARNING]
+> ⚠️ **Furniture** sells a lot but earns very little profit, and it gets the highest discounts.
 
 - 📉 **Tables** (about -15.2K) and **Bookcases** (about -3.6K) lose money; **Supplies** is also slightly negative.
 - 🏆 **Copiers, Phones and Accessories** are the most profitable sub-categories.
@@ -316,33 +377,39 @@ Custom icons (sales bars, money bag, boxes, discount tag, location pin, category
 
 | # | Action |
 |:-:|---|
-| 1 | **Review discounts on Furniture**, especially Tables and Bookcases, because high discounts are linked with losses. |
-| 2 | **Push Technology** (Phones, Copiers, Accessories) with more marketing because it is the most profitable. |
-| 3 | **Investigate the Central region** to find out why profit is low compared with its sales. |
-| 4 | **Protect the West and East** regions, which together bring most of the profit. |
-| 5 | **Track loss-making orders** using the Order Details page and fix pricing or shipping issues. |
+| 1️⃣ | **Review discounts on Furniture**, especially Tables and Bookcases, because high discounts are linked with losses. |
+| 2️⃣ | **Push Technology** (Phones, Copiers, Accessories) with more marketing because it is the most profitable. |
+| 3️⃣ | **Investigate the Central region** to find out why profit is low compared with its sales. |
+| 4️⃣ | **Protect the West and East** regions, which together bring most of the profit. |
+| 5️⃣ | **Track loss-making orders** using the Order Details page and fix pricing or shipping issues. |
+
+<div align="right"><a href="#top">⬆️ Back to top</a></div>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=slice&height=90&color=0:031B3A,100:0B4F9E&text=TOOLS%20%26%20HOW%20TO%20USE&fontColor=ffffff&fontSize=28&fontAlign=50&fontAlignY=50" width="100%" alt="Tools and How to Use"/>
+<a id="tools"></a>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:031B3A,100:0B4F9E&text=%F0%9F%9B%A0%EF%B8%8F%20%20TOOLS%20%26%20HOW%20TO%20USE&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="Tools & How To Use"/>
 
-### 🛠️ Tools and Features
+<div align="center">
 
-- 🟦 **Power BI Desktop** for data modelling, visuals and the report
-- 🎨 **Tidal theme** with a custom dark-blue background and white text
-- 🖼️ **Custom icons and a designed home page** for a polished, app-like feel
-- 🔗 **Page navigation cards** on the home page
-- 🎛️ **Slicers and customised visual interactions** for filtering
-- 🗓️ **Auto date tables** for Year, Quarter, Month and Day analysis
-- 🔎 **Report-level filter** on Ship Mode
+![Power BI Desktop](https://img.shields.io/badge/Power%20BI-Desktop-0B4F9E?style=for-the-badge&logo=powerbi&logoColor=white)
+![Tidal Theme](https://img.shields.io/badge/Theme-Tidal-0B72D7?style=for-the-badge)
+![Slicers](https://img.shields.io/badge/Slicers-Custom%20Interactions-2EC4FF?style=for-the-badge&labelColor=031B3A)
+![Navigation](https://img.shields.io/badge/Navigation-Page%20Cards-54B5FB?style=for-the-badge&labelColor=031B3A)
+![Auto Date](https://img.shields.io/badge/Date-Auto%20Tables-0B72D7?style=for-the-badge&labelColor=031B3A)
+![Filter](https://img.shields.io/badge/Filter-Ship%20Mode-0B4F9E?style=for-the-badge&labelColor=031B3A)
+
+</div>
 
 ### 🚀 How to Use
 
-1. Download or clone this repository.
-2. Open **`pr1_power_bi_salesdataset.pbix`** in **Power BI Desktop**.
-3. Start on the **HOME** page and click a card to move between pages.
-4. Use the **Region** and **Category** slicers to explore the data.
-5. Open **ORDER DETAILS** to check individual orders.
+| Step | Action |
+|:-:|---|
+| 1️⃣ | Download or clone this repository |
+| 2️⃣ | Open **`pr1_power_bi_salesdataset.pbix`** in **Power BI Desktop** |
+| 3️⃣ | Start on the **HOME** page and click a card to move between pages |
+| 4️⃣ | Use the **Region** and **Category** slicers to explore the data |
+| 5️⃣ | Open **ORDER DETAILS** to check individual orders |
 
 ### 📁 Project Structure
 
@@ -356,39 +423,43 @@ Custom icons (sales bars, money bag, boxes, discount tag, location pin, category
  ┗ 📜 README.md
 ```
 
-
 <div align="right"><a href="#top">⬆️ Back to top</a></div>
 
 <br/>
 
 <a id="conclusion"></a>
-<img src="https://capsule-render.vercel.app/api?type=slice&height=90&color=0:0B72D7,100:031B3A&text=CONCLUSION&fontColor=ffffff&fontSize=28&fontAlign=50&fontAlignY=50" width="100%" alt="Conclusion"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:0B72D7,100:031B3A&text=%F0%9F%8E%AF%20%20CONCLUSION&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="Conclusion"/>
 
 This project shows how a plain sales table can become a clear, interactive business story in Power BI. The report makes it easy to see that **Technology drives profit**, **Furniture needs better pricing and discount control**, and **the West region leads while Central needs attention**. It also shows steady **profit growth from 2014 to 2017**.
 
 Along the way the project covered the full Power BI workflow: **data modelling, KPI design, chart selection, slicers, visual interactions, navigation, theming and custom icons**.
 
-**🔭 Future improvements**
+### 🔭 Future Improvements
 
-- Add a **trend (line) chart** for monthly sales and profit.
-- Add **State or map visuals** for deeper location analysis.
-- Add a **Segment** slicer and a **Year** slicer.
-- Create **DAX measures** for profit margin % and year-over-year growth.
+- [ ] Add a **trend (line) chart** for monthly sales and profit
+- [ ] Add **State or map visuals** for deeper location analysis
+- [ ] Add a **Segment** slicer and a **Year** slicer
+- [ ] Create **DAX measures** for profit margin % and year-over-year growth
+
+<div align="right"><a href="#top">⬆️ Back to top</a></div>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=slice&height=90&color=0:031B3A,100:2EC4FF&text=FEEDBACK&fontColor=ffffff&fontSize=28&fontAlign=50&fontAlignY=50" width="100%" alt="Feedback"/>
+<a id="feedback"></a>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:031B3A,100:2EC4FF&text=%F0%9F%92%AC%20%20FEEDBACK&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="Feedback"/>
 
 Your feedback helps this project get better. 💙
 
-- ⭐ Liked it? **Star the repository.**
-- 🐞 Found a wrong number? **Open an issue.**
-- 💡 Have an idea for a new chart, page or KPI? **Share a suggestion.**
-- 🔀 Want to improve it? **Fork the repo and send a pull request.**
-
-<br/>
+| | How you can help |
+|:-:|---|
+| ⭐ | Liked it? **Star the repository** |
+| 🐞 | Found a wrong number? **Open an issue** |
+| 💡 | Have an idea for a new chart, page or KPI? **Share a suggestion** |
+| 🔀 | Want to improve it? **Fork the repo and send a pull request** |
 
 <div align="right"><a href="#top">⬆️ Back to top</a></div>
+
+<br/>
 
 <div align="center">
 
