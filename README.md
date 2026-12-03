@@ -28,10 +28,6 @@
 <a href="#conclusion"><img src="https://img.shields.io/badge/%F0%9F%8E%AF%20CONCLUSION-031B3A?style=for-the-badge&labelColor=0B72D7" alt="Conclusion"/></a>
 
 <br/><br/>
-
-[![Home Page](HOME%20PAGEE.png)](HOME%20PAGEE.png)
-<sub>🏠 The HOME page: click a card to jump to the Sales Dashboard or Order Details</sub>
-
 <br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=60&color=0:031B3A,100:0B72D7&text=%E2%9A%A1%20REPORT%20AT%20A%20GLANCE&fontColor=ffffff&fontSize=24&fontAlignY=50" width="92%" alt="Report at a glance"/>
@@ -144,7 +140,10 @@ flowchart LR
 
 ![Page](https://img.shields.io/badge/Page-1%20of%203-0B72D7?style=for-the-badge&labelColor=031B3A) ![Role](https://img.shields.io/badge/Role-Navigation%20Hub-2EC4FF?style=for-the-badge&labelColor=031B3A) ![Cards](https://img.shields.io/badge/Cards-2%20clickable-0B4F9E?style=for-the-badge&labelColor=031B3A)
 
-[![Home page](HomePage.png)](HomePage.png)
+
+[![Home Page](HOME%20PAGEE.png)](HOME%20PAGEE.png)
+
+
 </div>
 
 The landing page gives a quick summary of the report and works as the **navigation hub**.
