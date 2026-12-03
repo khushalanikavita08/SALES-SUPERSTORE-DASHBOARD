@@ -211,8 +211,7 @@ The category sales chart is set so that it does not filter the KPI cards (custom
 
 ![Page](https://img.shields.io/badge/Page-3%20of%203-0B72D7?style=for-the-badge&labelColor=031B3A) ![Level](https://img.shields.io/badge/Level-Order%20Lines-2EC4FF?style=for-the-badge&labelColor=031B3A) ![Use](https://img.shields.io/badge/Use-Drill-down-0B4F9E?style=for-the-badge&labelColor=031B3A)
 
-<img src="screenshots/03_order_details.png" width="92%" alt="Order details page"/>
-
+## ***[📋 ORDER DETAILS — CLICK HERE](ORDER%20DETAILS%20.png)***
 </div>
 
 A detailed, order-level table for drilling into individual transactions and checking the numbers behind the dashboard.
