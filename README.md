@@ -1,4 +1,4 @@
-# SALES SUPERSTORE-DASHBAORD
+<img width="1554" height="672" alt="image_c24aa9e4 (1)" src="https://github.com/user-attachments/assets/ab6a484f-21e6-4096-83c7-10b2cba93695" /># SALES SUPERSTORE-DASHBAORD
 <a id="top"></a>
 <div align="center">
 
@@ -91,8 +91,7 @@
 This is an interactive **Power BI report** built on the classic **Superstore** retail dataset. It converts **9,994 order lines (2014 to 2017)** into an easy-to-read analytics story with three parts: a designed home page, a KPI and chart dashboard, and an order-level detail table.
 
 
-! [image_c24aa9e4 (1).png…]()
-
+![Uploading image_c24aa9e4 (1).jpg…]()
 
 ### 🔭 Questions this report answers
 
