@@ -90,7 +90,7 @@
 
 This is an interactive **Power BI report** built on the classic **Superstore** retail dataset. It converts **9,994 order lines (2014 to 2017)** into an easy-to-read analytics story with three parts: a designed home page, a KPI and chart dashboard, and an order-level detail table.
 
-![Uploading image_c24aa9e4.jpg…]()
+![Uploading image_c24aa9e4 (1).png…]()
 
 ### 🔭 Questions this report answers
 
