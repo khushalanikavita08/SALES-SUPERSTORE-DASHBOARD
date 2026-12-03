@@ -29,8 +29,7 @@
 
 <br/><br/>
 
-<img src="screenshots/01_home_page.png" width="92%" alt="Home page of the report"/>
-
+[![Home Page](HOME%20PAGEE.png)](HOME%20PAGEE.png)
 <sub>🏠 The HOME page: click a card to jump to the Sales Dashboard or Order Details</sub>
 
 <br/><br/>
