@@ -140,8 +140,7 @@ flowchart LR
 
 ![Page](https://img.shields.io/badge/Page-1%20of%203-0B72D7?style=for-the-badge&labelColor=031B3A) ![Role](https://img.shields.io/badge/Role-Navigation%20Hub-2EC4FF?style=for-the-badge&labelColor=031B3A) ![Cards](https://img.shields.io/badge/Cards-2%20clickable-0B4F9E?style=for-the-badge&labelColor=031B3A)
 
-## [📸 VIEW HOME PAGE SCREENSHOT — CLICK HERE](HOME%20PAGEE.png)
-
+## [📸 VIEW HOME PAGE SCREENSHOT — CLICK HERE](HOMEE%20PAGEE%201.png)
 4.
 
 </div>
