@@ -1,11 +1,10 @@
 # SALES-SUPERSTORE-DASHBOARD
+<a id="top"></a>
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:031B3A,45:0B4F9E,100:2EC4FF&text=SUPERSTORE%20SALES&fontColor=ffffff&fontSize=62&fontAlignY=36&desc=POWER%20BI%20%C2%B7%20SALES%20ANALYTICS%20REPORT&descSize=20&descAlignY=58&animation=twinkling" width="100%" alt="Superstore Sales banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=290&color=0:031B3A,45:0B4F9E,100:2EC4FF&text=SUPERSTORE%20SALES&fontColor=ffffff&fontSize=62&fontAlignY=36&desc=POWER%20BI%20%C2%B7%20SALES%20ANALYTICS%20REPORT&descSize=20&descAlignY=58&animation=twinkling" width="100%" alt="Superstore Sales banner"/>
 
-<a href="#">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3200&pause=900&color=54B5FB&center=true&vCenter=true&width=720&lines=9%2C994+orders+turned+into+one+clean+story;Sales+%C2%B7+Profit+%C2%B7+Quantity+%C2%B7+Discount;Analyze+%E2%80%A2+Visualize+%E2%80%A2+Grow" alt="Typing animation"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3200&pause=900&color=54B5FB&center=true&vCenter=true&width=720&lines=9%2C994+orders+turned+into+one+clean+story;Sales+%C2%B7+Profit+%C2%B7+Quantity+%C2%B7+Discount;Analyze+%E2%80%A2+Visualize+%E2%80%A2+Grow" alt="Typing animation"/>
 
 <br/>
 
@@ -13,34 +12,75 @@
 ![Theme](https://img.shields.io/badge/Theme-Tidal%20Dark-031B3A?style=for-the-badge&labelColor=0B72D7)
 ![Records](https://img.shields.io/badge/Records-9,994-0B72D7?style=for-the-badge)
 ![Pages](https://img.shields.io/badge/Pages-3-2EC4FF?style=for-the-badge&labelColor=031B3A)
-![Period](https://img.shields.io/badge/2014%20--%202017-Orders-54B5FB?style=for-the-badge&labelColor=031B3A)
+![Period](https://img.shields.io/badge/Orders-2014%20--%202017-54B5FB?style=for-the-badge&labelColor=031B3A)
+![Status](https://img.shields.io/badge/Status-Completed-2EC4FF?style=for-the-badge&labelColor=0B4F9E)
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:031B3A,50:2EC4FF,100:031B3A" width="80%" alt="divider"/>
 
 <br/>
 
-<img src="screenshots/01_home_page.png" width="92%" alt="Home page of the report"/>
+<a href="#overview"><img src="https://img.shields.io/badge/%F0%9F%9A%80%20OVERVIEW-031B3A?style=for-the-badge&labelColor=0B72D7" alt="Overview"/></a>
+<a href="#home"><img src="https://img.shields.io/badge/%F0%9F%8F%A0%20HOME-031B3A?style=for-the-badge&labelColor=0B72D7" alt="Home"/></a>
+<a href="#dashboard"><img src="https://img.shields.io/badge/%F0%9F%93%8A%20DASHBOARD-031B3A?style=for-the-badge&labelColor=0B72D7" alt="Dashboard"/></a>
+<a href="#orders"><img src="https://img.shields.io/badge/%F0%9F%A7%BE%20ORDERS-031B3A?style=for-the-badge&labelColor=0B72D7" alt="Orders"/></a>
+<a href="#dataset"><img src="https://img.shields.io/badge/%F0%9F%97%83%EF%B8%8F%20DATASET-031B3A?style=for-the-badge&labelColor=0B72D7" alt="Dataset"/></a>
+<a href="#insights"><img src="https://img.shields.io/badge/%F0%9F%92%A1%20INSIGHTS-031B3A?style=for-the-badge&labelColor=0B72D7" alt="Insights"/></a>
+<a href="#conclusion"><img src="https://img.shields.io/badge/%F0%9F%8E%AF%20CONCLUSION-031B3A?style=for-the-badge&labelColor=0B72D7" alt="Conclusion"/></a>
 
 <br/><br/>
 
-**[🚀 Overview](#overview)** &nbsp;•&nbsp; **[🏠 Home](#home)** &nbsp;•&nbsp; **[📊 Dashboard](#dashboard)** &nbsp;•&nbsp; **[🧾 Orders](#orders)** &nbsp;•&nbsp; **[🗃️ Dataset](#dataset)** &nbsp;•&nbsp; **[💡 Insights](#insights)** &nbsp;•&nbsp; **[🎯 Conclusion](#conclusion)**
+<img src="screenshots/01_home_page.png" width="92%" alt="Home page of the report"/>
 
-</div>
+<sub>🏠 The HOME page: click a card to jump to the Sales Dashboard or Order Details</sub>
 
-<br/>
+<br/><br/>
 
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&height=60&color=0:031B3A,100:0B72D7&text=%E2%9A%A1%20REPORT%20AT%20A%20GLANCE&fontColor=ffffff&fontSize=24&fontAlignY=50" width="92%" alt="Report at a glance"/>
 
 <table>
 <tr>
-<td align="center" width="25%"><h3>💵 1.82M</h3><sub>TOTAL SALES</sub></td>
-<td align="center" width="25%"><h3>💰 221.5K</h3><sub>TOTAL PROFIT</sub></td>
-<td align="center" width="25%"><h3>📦 30,220</h3><sub>UNITS SOLD</sub></td>
-<td align="center" width="25%"><h3>🏷️ 15.5%</h3><sub>AVG DISCOUNT</sub></td>
+<td align="center" width="25%"><h2>💵</h2><h3>1.82M</h3><sub><b>TOTAL SALES</b></sub></td>
+<td align="center" width="25%"><h2>💰</h2><h3>221.5K</h3><sub><b>TOTAL PROFIT</b></sub></td>
+<td align="center" width="25%"><h2>📦</h2><h3>30,220</h3><sub><b>UNITS SOLD</b></sub></td>
+<td align="center" width="25%"><h2>🏷️</h2><h3>15.5%</h3><sub><b>AVG DISCOUNT</b></sub></td>
+</tr>
+<tr>
+<td align="center">🧾 <b>3,958</b><br/><sub>unique orders</sub></td>
+<td align="center">👥 <b>793</b><br/><sub>customers</sub></td>
+<td align="center">📍 <b>49</b><br/><sub>states</sub></td>
+<td align="center">🗂️ <b>3 / 17</b><br/><sub>categories / sub-categories</sub></td>
 </tr>
 </table>
 
 <sub>Figures follow the report filter: Ship Mode = Second Class and Standard Class</sub>
 
 </div>
+
+<br/>
+
+> [!IMPORTANT]
+> 🥇 **Technology is the star.** It has the highest sales, the highest profit (about 109.3K) and the lowest average discount (about 13.1%).
+
+> [!WARNING]
+> ⚠️ **Furniture needs attention.** It sells about 592.1K but earns only about 14.6K profit, and it gets the highest discounts (about 17.2%).
+
+> [!TIP]
+> 🌟 **West is the top region** in both sales (about 552.1K) and profit (about 77.6K). Profit also grew every year, from about 37.7K in 2014 to about 69.7K in 2017.
+
+<details>
+<summary><b>📑 Table of Contents (click to open)</b></summary>
+
+<br/>
+
+1. [Project Overview](#overview)
+2. [Home Page](#home)
+3. [Sales Dashboard](#dashboard)
+4. [Order Details](#orders)
+5. [Dataset Details](#dataset)
+6. [Key Insights and Recommendations](#insights)
+7. [Conclusion](#conclusion)
+
+</details>
 
 <br/>
 
@@ -85,6 +125,9 @@ flowchart LR
 
 > All pages use a **1920 x 1080** canvas set to *Fit to Page*.
 
+
+<div align="right"><a href="#top">⬆️ Back to top</a></div>
+
 <br/>
 
 <a id="home"></a>
@@ -95,6 +138,9 @@ The landing page gives a quick summary and works as the **navigation hub**. Two 
 <div align="center">
 <img src="screenshots/01_home_page.png" width="92%" alt="Home page"/>
 </div>
+
+
+<div align="right"><a href="#top">⬆️ Back to top</a></div>
 
 <br/>
 
@@ -132,6 +178,9 @@ The main analysis page: four KPI cards, three charts and two slicers, all in the
 
 > 🔎 **Report-level filter:** the whole report is filtered to **Ship Mode = Second Class and Standard Class**. First Class and Same Day orders are excluded from every visual, and all numbers in this README follow that filter.
 
+
+<div align="right"><a href="#top">⬆️ Back to top</a></div>
+
 <br/>
 
 <a id="orders"></a>
@@ -144,6 +193,9 @@ A detailed, order-level table for drilling into individual transactions and chec
 </div>
 
 **Columns shown:** Order Num.1 · Order Num.2 · Ship Date (Year / Quarter / Month / Day) · Category · Sub Category · Customer Name · Sum of Sales · Sum of Profit · Sum of Quantity
+
+
+<div align="right"><a href="#top">⬆️ Back to top</a></div>
 
 <br/>
 
@@ -210,6 +262,9 @@ The report uses the built-in **Tidal** theme on a dark navy background with whit
 | 🩵 | Sky Blue | `#54B5FB` | KPI values, secondary charts |
 
 Custom icons (sales bars, money bag, boxes, discount tag, location pin, category tag, order receipt) are added to every KPI and chart so the dashboard is friendly and easy to scan.
+
+
+<div align="right"><a href="#top">⬆️ Back to top</a></div>
 
 <br/>
 
@@ -301,6 +356,9 @@ Custom icons (sales bars, money bag, boxes, discount tag, location pin, category
  ┗ 📜 README.md
 ```
 
+
+<div align="right"><a href="#top">⬆️ Back to top</a></div>
+
 <br/>
 
 <a id="conclusion"></a>
@@ -329,6 +387,8 @@ Your feedback helps this project get better. 💙
 - 🔀 Want to improve it? **Fork the repo and send a pull request.**
 
 <br/>
+
+<div align="right"><a href="#top">⬆️ Back to top</a></div>
 
 <div align="center">
 
