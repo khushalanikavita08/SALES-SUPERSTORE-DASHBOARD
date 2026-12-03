@@ -166,8 +166,7 @@ The landing page gives a quick summary of the report and works as the **navigati
 
 ![KPI Cards](https://img.shields.io/badge/KPI%20Cards-4-0B72D7?style=for-the-badge&labelColor=031B3A) ![Charts](https://img.shields.io/badge/Charts-3-2EC4FF?style=for-the-badge&labelColor=031B3A) ![Slicers](https://img.shields.io/badge/Slicers-2-0B4F9E?style=for-the-badge&labelColor=031B3A) ![Theme](https://img.shields.io/badge/Theme-Tidal%20Dark-54B5FB?style=for-the-badge&labelColor=031B3A)
 
-<img src="screenshots/02_sales_dashboard.png" width="92%" alt="Sales dashboard"/>
-
+## [🏠 HOME PAGE](HOME%20PAGEE.png)
 </div>
 
 ### 🔹 KPI Cards
