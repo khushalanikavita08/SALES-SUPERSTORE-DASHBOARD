@@ -230,6 +230,11 @@ A detailed, order-level table for drilling into individual transactions and chec
 <img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:0B4F9E,100:2EC4FF&text=%F0%9F%93%A4%20%20SAMPLE%20OUTPUT&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="Sample Output"/>
 
 <br/>
+<img width="464" height="562" alt="kpi card " src="https://github.com/user-attachments/assets/5ed27d78-ddb1-4448-83c9-c54855fb9b73" />
+ <img width="283" height="290" alt="bar chart " src="https://github.com/user-attachments/assets/952b455f-508b-458f-b0cb-1ce025d324fb" />
+<img width="254" height="234" alt="pie chart " src="https://github.com/user-attachments/assets/1a96e564-b044-417e-a87d-589f09d758d0" />
+
+
 
 <a id="dataset"></a>
 <img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:031B3A,100:0B72D7&text=%F0%9F%97%83%EF%B8%8F%20%20DATASET%20DETAILS&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="Dataset Details"/>
