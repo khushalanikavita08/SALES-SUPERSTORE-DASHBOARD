@@ -224,15 +224,16 @@ A detailed, order-level table for drilling into individual transactions and chec
 
 > [!TIP]
 > Use this page to spot loss-making orders and to verify any number shown on the dashboard.
-
 <div align="right"><a href="#top">⬆️ Back to top</a></div>
 
+
 <br/>
+
+
 
 <p align="center">
   <img src="sample-output-banner.svg" alt="Sample Output Banner" width="100%">
 </p>
-
 
 
 
