@@ -226,16 +226,10 @@ A detailed, order-level table for drilling into individual transactions and chec
 > Use this page to spot loss-making orders and to verify any number shown on the dashboard.
 <div align="right"><a href="#top">⬆️ Back to top</a></div>
 
+<a id="sample-output"></a>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:0B4F9E,100:2EC4FF&text=%F0%9F%93%A4%20%20SAMPLE%20OUTPUT&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="Sample Output"/>
 
 <br/>
-
-
-
-<p align="center">
-  <img src="sample-output-banner.svg" alt="Sample Output Banner" width="100%">
-</p>
-
-
 
 <a id="dataset"></a>
 <img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:031B3A,100:0B72D7&text=%F0%9F%97%83%EF%B8%8F%20%20DATASET%20DETAILS&fontColor=ffffff&fontSize=32&fontAlign=50&fontAlignY=52" width="100%" alt="Dataset Details"/>
